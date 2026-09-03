@@ -37,7 +37,9 @@ Wait for the user's response before proceeding. Update the list based on feedbac
 
 ## Step 4 — Deep research
 
-For each approved competitor, search the web to gather:
+For any competitor newly discovered in Step 2 (not present in PREVIOUS_SNAPSHOT), verify first that it is still actually operating before doing full research on it: check that its app store listing resolves (not 404), its domain isn't parked/for sale, and do a quick search for dissolution, shutdown, or "no longer available" signals. A competitor can look newly relevant in search results while actually being defunct — don't assume "found in a search" means "active." If it turns out to be defunct, still include it in the snapshot with `status: "defunct"` and a `notable` note explaining what was found, but skip the rest of the deep-research fields below (pricing, positioning, etc. are moot for a dead product).
+
+For each approved competitor confirmed active, search the web to gather:
 - Core features and value proposition
 - Target audience
 - Pricing (use the `pricing` field from competitors.md as a starting point — verify and update if outdated)
